@@ -53,11 +53,26 @@ Responsivo: O site deve ser totalmente responsivo, permitindo fácil acesso via 
 Interface Simples e Intuitiva: O foco deve ser a usabilidade, com informações claras e de fácil acesso.
 Essa ideia pode ser adaptada conforme as necessidades específicas da cidade e a infraestrutura existente para a coleta de dados em tempo real.
 
+REQUISITOS FUNCIONAIS:
+
 
 | ID  | Descrição | 
 | ------------- | ------------- |
-| FR-01  | nome,email,data  |
-| FR-02  | placa do veiculo,ano,modelo  |
+| FR-01  | nome,email,cpf  |
+| FR-02  | placa do veiculo  |
+| FR-03  | acessar para ver se tem multa |
+| FR-04  | ver qual foi sua multa |
+| FR-05  | ver o valor da sua multa |
+| FR-06  | ver se você pagou a multa |
+
+
+REQUISITOS NÃO FUNCIONAIS:
+
+| ID  | DESCRIÇÃO |
+| ------------- | -------------| 
+| FR-01 | o site pode sair e não salvar sozinho|
+| FR-02 | você pode pagar e aparecer algum erro de pagamento |
+| FR-03 | pode ocorrer erro de entrega| 
 
 
 
